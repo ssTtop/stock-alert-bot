@@ -1,6 +1,6 @@
 {
   "price": {
-    "CBRS:above:105": false,
+    "CBRS:above:105": true,
     "CBRS:below:100": false
   },
   "stage": {
